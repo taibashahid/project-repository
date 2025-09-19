@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Static Website on AWS EC2</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #0073e6;
+            color: #fff;
+            padding: 20px 0;
+        }
+        main {
+            padding: 40px 20px;
+        }
+        footer {
+            background: #333;
+            color: #fff;
+            padding: 10px 0;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        h1 {
+            margin: 0;
+        }
+        p {
+            font-size: 1.2em;
+        }
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #0073e6;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background: #005bb5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Static Website</h1>
+    </header>
+
+    <main>
+        <p>This static website is hosted on an AWS EC2 instance using the Apache Web Server.</p>
+        <a href="#" class="button">Learn More</a>
+    </main>
+
+    <footer>
+        <p>© 2025 My Static Website</p>
+    </footer>
+</body>
+</html>
